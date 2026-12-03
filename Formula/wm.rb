@@ -1,7 +1,7 @@
 class Wm < Formula
   desc "Machine and AI governance CLI with an MCP server, zero dependencies"
   homepage "https://trywatchmen.cloud"
-  version "3.2.11"
+  version "3.2.12"
   license "MIT"
   # Versioned, per-platform-pinned URLs.
   # Versioned URLs make the formula content cryptographically pin
@@ -9,14 +9,14 @@ class Wm < Formula
   # ships the new formula's URLs break the cache cleanly.
   on_macos do
     on_arm do
-      url "https://releases.trywatchmen.cloud/download/community/3.2.11/macos-arm64"
-      sha256 "28a166f0cea9b331598f1664aa7bdf4ff2524dab30a8fd50d685072bb93c2056"
+      url "https://releases.trywatchmen.cloud/download/community/3.2.12/macos-arm64"
+      sha256 "21a9774ad375dfd4f765ea79bc42a363cc3784054b7630107c23873a8e51e3e4"
     end
   end
   on_linux do
     on_intel do
-      url "https://releases.trywatchmen.cloud/download/community/3.2.11/linux-x86_64"
-      sha256 "9b13f782ef5160ca7d23e4f7406e2a9f7f686a16e51a85e3080675b815e0f9a5"
+      url "https://releases.trywatchmen.cloud/download/community/3.2.12/linux-x86_64"
+      sha256 "38c6d7e93cdea9fefa639e6a16520bf8864b3c20b4af46806de79c63ba4e3ad8"
     end
   end
   def install
